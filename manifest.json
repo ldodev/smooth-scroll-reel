@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Scroll Reel",
+  "version": "1.0",
+  "description": "Click to smoothly scroll to the bottom with animations playing. Built for screen recordings.",
+  "permissions": ["activeTab", "scripting"],
+  "background": { "service_worker": "background.js" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": {
+    "default_title": "Scroll Reel (click again or Esc to stop)",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  }
+}
